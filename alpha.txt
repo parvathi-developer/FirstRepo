@@ -1,0 +1,2 @@
+This is my first repo using git bash command 
+I m trying to create a git project and trying all the basic commands
