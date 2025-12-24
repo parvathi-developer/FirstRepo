@@ -1,1 +1,2 @@
-New beta file to learn git properly
+New beta file to learn git properly 
+Trying to perform pull on this beta file
